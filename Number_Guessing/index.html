@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="instructions">
+            <h2>Instructions of the are below:</h2>
+            <ul>
+                <li>Guess the Number by moving the slider</li>
+                <li>Color changes to Yellow if the guessed number is smaller</li>
+                <li>Color changes to Red if the guessed number is greater</li>
+                <li>Color changes to Green if the guessed number is correct</li>
+                <li>Maximum Attempts allowed is 6</li>
+            </ul>
+        </div>
+        
+        <input type="range" id="guessSlider" min="1" max="10" value="1">
+
+        <div class="number-circles">
+            <div class="circle" id="circle-1">1</div>
+            <div class="circle" id="circle-2">2</div>
+            <div class="circle" id="circle-3">3</div>
+            <div class="circle" id="circle-4">4</div>
+            <div class="circle" id="circle-5">5</div>
+            <div class="circle" id="circle-6">6</div>
+            <div class="circle" id="circle-7">7</div>
+            <div class="circle" id="circle-8">8</div>
+            <div class="circle" id="circle-9">9</div>
+            <div class="circle" id="circle-10">10</div>
+        </div>
+
+        <h3 id="attemptCount">Attempt No. 1</h3>
+        <h3 id="resultMessage"></h3>
+    </div>
+    <script src="Game.js"></script>
+</body>
+</html>
